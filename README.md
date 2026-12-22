@@ -8,26 +8,28 @@ I write as a research public historian and co-founder of [MarineLives](https://w
 
 *Click a heading with an arrow to open or close its section.*
 
-## Latest articles
+## Most popular articles
 
-The three newest articles on Generative Lives. All are free to read.
+The three articles at the top of Substack's "Top" list in December 2026. All articles are free to read.
+
+| Date | Article | In brief |
+|---|---|---|
+| 4 December 2025 | [A New Lens into the Archive](https://generativelives.substack.com/p/a-new-lens-into-the-archive) | First tests of Gemini 3 Pro on Armenian and Russian documents, by an historian who reads neither language, and how he checked the results. |
+| 6 March 2026 | [History vibe coding](https://generativelives.substack.com/p/history-vibe-coding) | An offer to coach historians who have never coded, with project ideas from probate inventories to parish maps, and a planned soundscape of the seventeenth-century Thames waterfront. |
+| 4 January 2026 | [Opening the Ottoman Archive](https://generativelives.substack.com/p/opening-the-ottoman-archive) | How an historian without the languages can find, read and check documents in Ottoman Turkish, Albanian, Bulgarian, Greek and Armenian, using a two-stage method for the harder scripts. |
+
+<details>
+<summary><h3>Other articles (7)</h3></summary>
+
+Newest first.
 
 | Date | Article | In brief |
 |---|---|---|
 | 29 April 2026 | [The Historian's Desktop](https://generativelives.substack.com/p/the-historians-desktop) | The plan, as it stood that spring, for a governed AI research environment designed by historians for historians: skills, links to archives and rules of conduct. |
-| 6 March 2026 | [History vibe coding](https://generativelives.substack.com/p/history-vibe-coding) | An offer to coach historians who have never coded, with project ideas from probate inventories to parish maps, and a planned soundscape of the seventeenth-century Thames waterfront. |
 | 26 February 2026 | [Cowork for Historians: skills and workflows](https://generativelives.substack.com/p/cowork-for-historians-skills-and) | Why written skill files are the key to using Claude Cowork for research, with a prompt for making your first one. |
-
-<details>
-<summary><h3>Earlier articles (7)</h3></summary>
-
-| Date | Article | In brief |
-|---|---|---|
 | 21 February 2026 | [An Ottoman Turkish document viewer built with Claude Cowork](https://generativelives.substack.com/p/an-ottoman-turkish-document-viewer) | A zoomable viewer for the Ottoman government gazette of 1831, with transcription, transliteration and translations, first built in five hours by an historian who doesn't code. |
-| 4 January 2026 | [Opening the Ottoman Archive](https://generativelives.substack.com/p/opening-the-ottoman-archive) | How an historian without the languages can find, read and check documents in Ottoman Turkish, Albanian, Bulgarian, Greek and Armenian, using a two-stage method for the harder scripts. |
 | 21 December 2025 | [Message in a Script](https://generativelives.substack.com/p/message-in-a-script) | A cryptographic puzzle for the holidays. |
 | 20 December 2025 | [Mid-C20th Yiddish HTR](https://generativelives.substack.com/p/mid-c20th-yiddish-htr) | Gemini 3 Pro reads a handwritten Yiddish letter: five good lines, then four that went badly wrong, and why. Proposes skill files for handwritten text recognition (HTR). |
-| 4 December 2025 | [A New Lens into the Archive](https://generativelives.substack.com/p/a-new-lens-into-the-archive) | First tests of Gemini 3 Pro on Armenian and Russian documents, by an historian who reads neither language, and how he checked the results. |
 | 30 October 2025 | [What's top of my mind?](https://generativelives.substack.com/p/whats-top-of-my-mind) | Topics for future articles: personal archives, small community archives, AI literacy and an archival assistant. |
 | 26 October 2025 | [Introducing myself: Colin Greenstreet, research public historian](https://generativelives.substack.com/p/introducing-myself-colin-greenstreet) | Who I am, the public history projects I have worked on since 2012, and how I came to generative AI. |
 
