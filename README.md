@@ -19,12 +19,13 @@ The three articles at the top of Substack's "Top" list in December 2026. All art
 | 4 January 2026 | [Opening the Ottoman Archive](https://generativelives.substack.com/p/opening-the-ottoman-archive) | How an historian without the languages can find, read and check documents in Ottoman Turkish, Albanian, Bulgarian, Greek and Armenian, using a two-stage method for the harder scripts. |
 
 <details>
-<summary><h3>Other articles (7)</h3></summary>
+<summary><h3>Other articles (8)</h3></summary>
 
 Newest first.
 
 | Date | Article | In brief |
 |---|---|---|
+| 22 December 2026 | [Marking my own homework](https://generativelives.substack.com/p/marking-my-own-homework) | A Christmas message: ten predictions about AI and history, made in two talks in 2024 and marked two years on. |
 | 29 April 2026 | [The Historian's Desktop](https://generativelives.substack.com/p/the-historians-desktop) | The plan, as it stood that spring, for a governed AI research environment designed by historians for historians: skills, links to archives and rules of conduct. |
 | 26 February 2026 | [Cowork for Historians: skills and workflows](https://generativelives.substack.com/p/cowork-for-historians-skills-and) | Why written skill files are the key to using Claude Cowork for research, with a prompt for making your first one. |
 | 21 February 2026 | [An Ottoman Turkish document viewer built with Claude Cowork](https://generativelives.substack.com/p/an-ottoman-turkish-document-viewer) | A zoomable viewer for the Ottoman government gazette of 1831, with transcription, transliteration and translations, first built in five hours by an historian who doesn't code. |
