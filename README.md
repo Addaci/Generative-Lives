@@ -42,9 +42,9 @@ Newest first.
 |---|---|
 | `talks/` | Slides from two talks on new skills for historians |
 
-**A New Skill Set for Historians.** The National Archives, Kew, 19 July 2024 (43 slides). How historians might work with intelligent agents, with three examples: Wallis, on English and Welsh parishes; Aurelius-Archives, on archive catalogues; and Aurelius-HTR, on handwritten text recognition (HTR). [Open the slides](talks/TNA_AI_Week_New_Skills_for_Historians_FINAL_19072024.pdf)
+**A New Skill Set for Historians.** The National Archives, Kew, 19 July 2024 (43 slides). How historians might work with intelligent agents, with three examples: Wallis, on English and Welsh parishes; Aurelius-Archives, on archive catalogues; and Aurelius-HTR, on handwritten text recognition (HTR). [Open the slides](talks/TNA_AI_Week_New_Skills_for_Historians_FINAL_19072024.pdf) or [download the PDF](https://github.com/Addaci/Generative-Lives/raw/main/talks/TNA_AI_Week_New_Skills_for_Historians_FINAL_19072024.pdf)
 
-**AI assistants and agents: A New Skill Set for Historians?** Digital History seminar, Institute of Historical Research, 19 November 2024 (35 slides). Five experiments with language models, and the case for historians and archivists building domain-specific tools together. [Open the slides](talks/IHR-Digital_Seminar_New_Skills_for_Historians_FINAL_19112024-.pdf)
+**AI assistants and agents: A New Skill Set for Historians?** Digital History seminar, Institute of Historical Research, 19 November 2024 (35 slides). Five experiments with language models, and the case for historians and archivists building domain-specific tools together. [Open the slides](talks/IHR-Digital_Seminar_New_Skills_for_Historians_FINAL_19112024-.pdf) or [download the PDF](https://github.com/Addaci/Generative-Lives/raw/main/talks/IHR-Digital_Seminar_New_Skills_for_Historians_FINAL_19112024-.pdf)
 
 Both talks are records of their moment. The custom GPTs linked in the slides stopped working in December 2026, when OpenAI retired them.
 
