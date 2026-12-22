@@ -6,7 +6,10 @@ This repository goes with [Generative Lives](https://substack.com/@generativeliv
 
 I write as a research public historian and co-founder of [MarineLives](https://www.marinelives.org/), the volunteer project that transcribes records of the English High Court of Admiralty. I have been interested in history tech since 2012, when MarineLives began. I am not a coder. I test language models on real historical research work, on manuscripts in several languages and scripts, and I show what went wrong as well as what worked.
 
-## Articles
+*Click a heading to open its section.*
+
+<details>
+<summary><h2>Articles (10)</h2></summary>
 
 All ten articles published on Generative Lives so far, newest first. They are free to read.
 
@@ -23,7 +26,10 @@ All ten articles published on Generative Lives so far, newest first. They are fr
 | 30 October 2025 | [What's top of my mind?](https://generativelives.substack.com/p/whats-top-of-my-mind) | Topics for future articles: personal archives, small community archives, AI literacy and an archival assistant. |
 | 26 October 2025 | [Introducing myself: Colin Greenstreet, research public historian](https://generativelives.substack.com/p/introducing-myself-colin-greenstreet) | Who I am, the public history projects I have worked on since 2012, and how I came to generative AI. |
 
-## What is here
+</details>
+
+<details>
+<summary><h2>What is here: two talks</h2></summary>
 
 | Folder | Contents |
 |---|---|
@@ -35,21 +41,32 @@ All ten articles published on Generative Lives so far, newest first. They are fr
 
 Both talks are records of their moment. The custom GPTs linked in the slides stopped working in December 2026, when OpenAI retired them.
 
-## The AI + History Collaboratory
+</details>
+
+<details>
+<summary><h2>The AI + History Collaboratory</h2></summary>
 
 I convene the [AI + History Collaboratory](https://github.com/ai-and-history-collaboratory), an online forum for historians exploring how generative AI can support historical research. It grew out of MarineLives in late 2024. Members meet by Zoom and share work between sessions on GitHub, on three main themes: machine transcription of handwriting, reusable skills and workflows, and connecting language models to archives and databases. You don't need to be a coder to take part. If you would like to join, message me on LinkedIn.
 
-## Related repository
+</details>
+
+<details>
+<summary><h2>Related repository</h2></summary>
 
 [HCA](https://github.com/Addaci/HCA): transcriptions of High Court of Admiralty deposition books, and tools for measuring HTR.
 
-## Licence
+</details>
+
+<details>
+<summary><h2>Licence</h2></summary>
 
 Unless a file says otherwise, my own work in this repository is released under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may copy, adapt and reuse it, provided you give credit. Images, quotations and screenshots by others in the slides remain theirs, and the licence does not cover them.
 
 To cite a talk:
 
 > Colin Greenstreet, "A New Skill Set for Historians", talk at The National Archives, Kew, 19 July 2024, https://github.com/Addaci/Generative-Lives. CC BY 4.0.
+
+</details>
 
 ## Contact
 
