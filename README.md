@@ -6,7 +6,7 @@ This repository goes with [Generative Lives](https://substack.com/@generativeliv
 
 I write as a research public historian and co-founder of [MarineLives](https://www.marinelives.org/), the volunteer project that transcribes records of the English High Court of Admiralty. I have been interested in history tech since 2012, when MarineLives began. I am not a coder. I test language models on real historical research work, on manuscripts in several languages and scripts, and I show what went wrong as well as what worked.
 
-*Click a heading to open its section.*
+*Click a heading to open or close its section.*
 
 <details>
 <summary><h2>Articles (10)</h2></summary>
@@ -28,7 +28,7 @@ All ten articles published on Generative Lives so far, newest first. They are fr
 
 </details>
 
-<details>
+<details open>
 <summary><h2>What is here: two talks</h2></summary>
 
 | Folder | Contents |
@@ -43,14 +43,14 @@ Both talks are records of their moment. The custom GPTs linked in the slides sto
 
 </details>
 
-<details>
+<details open>
 <summary><h2>The AI + History Collaboratory</h2></summary>
 
 I convene the [AI + History Collaboratory](https://github.com/ai-and-history-collaboratory), an online forum for historians exploring how generative AI can support historical research. It grew out of MarineLives in late 2024. Members meet by Zoom and share work between sessions on GitHub, on three main themes: machine transcription of handwriting, reusable skills and workflows, and connecting language models to archives and databases. You don't need to be a coder to take part. If you would like to join, message me on LinkedIn.
 
 </details>
 
-<details>
+<details open>
 <summary><h2>Related repository</h2></summary>
 
 [HCA](https://github.com/Addaci/HCA): transcriptions of High Court of Admiralty deposition books, and tools for measuring HTR.
