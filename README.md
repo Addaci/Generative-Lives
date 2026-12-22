@@ -2,7 +2,7 @@
 
 *Uses of generative AI in historical and archival research. Perspectives from a research public historian.*
 
-This repository goes with [Generative Lives](https://substack.com/@generativelives), Colin Greenstreet's Substack. It holds talks and other material that readers may want to download, use or adapt.
+This repository goes with [Generative Lives](https://substack.com/@generativelives), Colin Greenstreet's Substack. It holds talks, my research conduct rules and other material that readers may want to download, use or adapt.
 
 I write as a research public historian and co-founder of [MarineLives](https://www.marinelives.org/), the volunteer project that transcribes records of the English High Court of Admiralty. I have been interested in history tech since 2012, when MarineLives began. I am not a coder. I test language models on real historical research work, on manuscripts in several languages and scripts, and I show what went wrong as well as what worked.
 
@@ -36,7 +36,16 @@ Newest first.
 </details>
 
 <details open>
-<summary><h2>What is here: two talks</h2></summary>
+<summary><h2>My research conduct rules</h2></summary>
+
+The rules I give Claude, the AI model made by Anthropic, for historical research. They cover thirteen topics, from grading confidence and reconstructing families to matching people across archives and quoting the record in its own words. This is a public edition: examples from unpublished research are left out.
+
+[Read the rules](research-conduct-rules/research-conduct-rules.md) (version 2.8, December 2026). Take what is useful, but write your own.
+
+</details>
+
+<details open>
+<summary><h2>Two talks</h2></summary>
 
 | Folder | Contents |
 |---|---|
