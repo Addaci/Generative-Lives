@@ -6,18 +6,23 @@ This repository goes with [Generative Lives](https://substack.com/@generativeliv
 
 I write as a research public historian and co-founder of [MarineLives](https://www.marinelives.org/), the volunteer project that transcribes records of the English High Court of Admiralty. I have been interested in history tech since 2012, when MarineLives began. I am not a coder. I test language models on real historical research work, on manuscripts in several languages and scripts, and I show what went wrong as well as what worked.
 
-*Click a heading to open or close its section.*
+*Click a heading with an arrow to open or close its section.*
 
-<details>
-<summary><h2>Articles (10)</h2></summary>
+## Latest articles
 
-All ten articles published on Generative Lives so far, newest first. They are free to read.
+The three newest articles on Generative Lives. All are free to read.
 
 | Date | Article | In brief |
 |---|---|---|
 | 29 April 2026 | [The Historian's Desktop](https://generativelives.substack.com/p/the-historians-desktop) | The plan, as it stood that spring, for a governed AI research environment designed by historians for historians: skills, links to archives and rules of conduct. |
 | 6 March 2026 | [History vibe coding](https://generativelives.substack.com/p/history-vibe-coding) | An offer to coach historians who have never coded, with project ideas from probate inventories to parish maps, and a planned soundscape of the seventeenth-century Thames waterfront. |
 | 26 February 2026 | [Cowork for Historians: skills and workflows](https://generativelives.substack.com/p/cowork-for-historians-skills-and) | Why written skill files are the key to using Claude Cowork for research, with a prompt for making your first one. |
+
+<details>
+<summary><h3>Earlier articles (7)</h3></summary>
+
+| Date | Article | In brief |
+|---|---|---|
 | 21 February 2026 | [An Ottoman Turkish document viewer built with Claude Cowork](https://generativelives.substack.com/p/an-ottoman-turkish-document-viewer) | A zoomable viewer for the Ottoman government gazette of 1831, with transcription, transliteration and translations, first built in five hours by an historian who doesn't code. |
 | 4 January 2026 | [Opening the Ottoman Archive](https://generativelives.substack.com/p/opening-the-ottoman-archive) | How an historian without the languages can find, read and check documents in Ottoman Turkish, Albanian, Bulgarian, Greek and Armenian, using a two-stage method for the harder scripts. |
 | 21 December 2025 | [Message in a Script](https://generativelives.substack.com/p/message-in-a-script) | A cryptographic puzzle for the holidays. |
